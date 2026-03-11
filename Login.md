@@ -22,7 +22,7 @@ The following structure highlights only the files necessary for the login functi
 
 ---
 
-## � Implementation Summary (Tabular Form)
+## Implementation Summary (Tabular Form)
 
 For an easy understanding of how the frontend and backend interact, here is a detailed breakdown:
 
@@ -39,7 +39,7 @@ For an easy understanding of how the frontend and backend interact, here is a de
 
 ---
 
-## �🚀 Step-by-Step Implementation
+## 🚀 Step-by-Step Implementation
 
 ### Phase 1: Backend (Server-Side)
 
